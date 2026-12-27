@@ -1,0 +1,20 @@
+# Quantum environment reconstruction
+
+> Given the received system alone, how accurately can a channel reproduce the coherent environment? All distances are full diamond norms. The local supremum of the error divided by squared distance to identity is 2 even in growing dimension. The global supremum lies above 2.16996062906626 and at most 2.423.
+
+## Scientific route
+
+- [Overview](README.md) gives the question, graph and results.
+- [Model](science/model.md) defines the two optimizations and the dominant label. Use this page for the order of limits, allowed reference and local supremum.
+- [Relative reconstruction law](science/relative-law.md) gives both finite bounds, the trace repair and a reference test for arbitrary simulators. Ratios multiply the inverse dominant Kraus operator on the right.
+- [Sharpness](science/sharpness.md) derives the four-level correction and shows how raw error commutators mislead in both directions.
+- [Universal upper bound](science/global-bound.md) constructs the simulator via two inverses and certifies the two-dimensional inequality.
+- [Finite-noise family](science/finite-noise.md) derives the exact scalar optimum, the six-qubit threshold at 8% and the peak over all equal-weight anticommuting Pauli examples. No claim of global extremality for this family.
+- [Context](references/RELATED_WORK.md) and [sources](references/references.bib) distinguish prior results, reused proofs and new bounds.
+
+## Study and reproduction
+
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) starts from a phase flip and translates the norm and map conventions.
+- [Milestone map](learning/MILESTONES.md) develops the model in M01–M09, the local law in M10–M20, the universal guarantee in M21–M25 and the finite example in M26–M30.
+- [Verification](verification/README.md) explains the exact certificates and numerical tests. Run python3 verification/run_all.py from the root.
+- [Simulator](verification/check_simulator.py) returns Kraus matrices given a specified channel, budget and suitable input representation. No free label, sample-based identification or gate complexity bound.

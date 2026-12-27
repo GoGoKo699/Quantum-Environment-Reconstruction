@@ -59,9 +59,9 @@ A column of operators acts by stacking their outputs on a common input. Its squa
 L(H)=H+\Psi(H).
 ```
 
-Trace preservation gives $`L(I)=P^{-2}`$ and $`\|\Psi(I)\|=y`$. Thus the column of nonzero-index ratios has norm $`\sqrt y`$. The column of all products $`T_iT_a`$ for positive indices has norm at most $`y`$, by applying this bound twice. Hence $`c\le 2y`$. If $`y=0`$, the environment is fixed and the theorem follows. Assume $`0\lt y\lt 1`$ below.
+Trace preservation gives $`L(I)=P^{-2}`$ and $`\|\Psi(I)\|=y`$. Thus the column of nonzero-index ratios has norm $`\sqrt y`$. The column of all products $`T_{i}T_{a}`$ for positive indices has norm at most $`y`$, by applying this bound twice. Hence $`c\le 2y`$. If $`y=0`$, the environment is fixed and the theorem follows. Assume $`0\lt y\lt 1`$ below.
 
-Represent a completely positive simulator by blocks $`Y_i`$ mapping the receiver to a common residual space. It applies the column $`\sum_i |i\rangle\otimes Y_i`$ and traces out that space. This represents any channel by Stinespring dilation, with $`\sum_iY_i^\dagger Y_i=I`$ for trace preservation. Write $`e_{ij}=|i\rangle\langle j|`$ on the environment. Then
+Represent a completely positive simulator by blocks $`Y_i`$ mapping the receiver to a common residual space. It applies the column $`\sum_i |i\rangle\otimes Y_i`$ and traces out that space. This represents any channel by Stinespring dilation, with $`\sum_{i} Y_{i}^\dagger Y_i=I`$ for trace preservation. Write $`e_{ij}=|i\rangle\langle j|`$ on the environment. Then
 
 ```math
 \begin{aligned}
@@ -72,11 +72,11 @@ Z_i&=(Y_iT_a)_{a\ge 0},\\
 \end{aligned}
 ```
 
-Here $`DN`$ denotes composition. Define $`E_i=Y_i-Y_0T_i`$ and stack the residuals
+Here $`DN`$ denotes composition. Define $`E_i=Y_i-Y_{0}T_{i}`$ and stack the residuals
 
 ```math
 \begin{aligned}
-R_i&=Z_i-Z_0T_i,\\
+R_i&=Z_i-Z_{0}T_{i},\\
 R_{ia}&=E_iT_a+Y_0[T_i,T_a].
 \end{aligned}
 ```
@@ -127,7 +127,7 @@ The $`a=0`$ part of $`R`$ is $`E`$. The remaining column has norm at most $`\sqr
 D_0^*(I)-I=L^{-1}\left(\sum_i R_i^\dagger R_i\right).
 ```
 
-Write $`M=\sum_iR_i^\dagger R_i\ge 0`$. An upper bound in the positive-semidefinite order suffices here. Grouping the series in pairs gives
+Write $`M=\sum_{i} R_{i}^\dagger R_i\ge 0`$. An upper bound in the positive-semidefinite order suffices here. Grouping the series in pairs gives
 
 ```math
 \begin{aligned}
@@ -164,7 +164,7 @@ Its squared norm is at most $`(1+\alpha^2 y)/(1-x)`$. Project the output and ref
 {\sqrt{1+\alpha^{-2}}},\qquad i\gt 0 .
 ```
 
-The target gives probability zero because both amplitudes reduce to $`T_i u`$ before subtraction. For the simulation the two amplitudes reduce to $`Z_i u`$ and $`Z_0T_i u`$. Before normalizing the input the probability weight is therefore $`\|Ru\|^2/(1+\alpha^{-2})`$. Taking a supremum gives
+The target gives probability zero because both amplitudes reduce to $`T_i u`$ before subtraction. For the simulation the two amplitudes reduce to $`Z_i u`$ and $`Z_{0}T_{i} u`$. Before normalizing the input the probability weight is therefore $`\|Ru\|^2/(1+\alpha^{-2})`$. Taking a supremum gives
 
 ```math
 \|R\|^2\le \tfrac12 d_0(1+\sqrt y)^2 .

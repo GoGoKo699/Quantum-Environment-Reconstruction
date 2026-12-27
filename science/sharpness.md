@@ -52,7 +52,7 @@ Y_2&=h E_{20}-t E_{31}.
 \end{aligned}
 ```
 
-These are well defined near zero. The squared column norm on level zero is $`1-2t^2+2t^4-q+2h^2=1`$. On each intermediate level it is $`b^2+t^2=1`$, and level three is unchanged. All off-diagonals of $`\sum_iY_i^\dagger Y_i`$ vanish, proving trace preservation.
+These are well defined near zero. The squared column norm on level zero is $`1-2t^2+2t^4-q+2h^2=1`$. On each intermediate level it is $`b^2+t^2=1`$, and level three is unchanged. All off-diagonals of $`\sum_{i} Y_{i}^\dagger Y_i`$ vanish, proving trace preservation.
 
 To check all inputs at once, strip off the two outer factors of $`P`$ in the adjoint difference and write
 

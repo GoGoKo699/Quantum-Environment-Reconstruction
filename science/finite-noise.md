@@ -12,7 +12,7 @@ The limit here takes the number of qubits to infinity at **fixed** error probabi
 
 ## The experiment
 
-Use the anticommuting family of [Lee and Hsieh, Eqs. (60)–(62)](https://arxiv.org/pdf/2612.28146v1#page=6). On $`m\ge 1`$ qubits let $`n=2m+1`$. Choose $`g_0=I`$ and take the other $`g_i`$ to be the following Pauli strings, with $`1\le j\le m`$ and $`S=X,Y`$:
+Use the anticommuting family of [Lee and Hsieh, Eqs. (60)–(62)](https://arxiv.org/pdf/2612.28146v1#page=6). On $`m\ge 1`$ qubits let $`n=2m+1`$. Choose $`g_0=I`$ and take the other $`g_i`$ to be the following Pauli strings, with $`1\le j\le m`$ and $`S=X,Y`$.
 
 ```math
  Z^{\otimes(j-1)}\otimes S\otimes I^{\otimes(m-j)},
@@ -104,7 +104,7 @@ Take $`S`$ supported on that plane with diagonal $`(a,1-a)`$ and real coherence 
 
 ## Six qubits versus five at fixed probability
 
-Set $`p=2/25`$, so the threshold $`2\varepsilon^2`$ is $`32/625`$. A lower bound that needs no minimization comes from a Hermitian observable $`W`$ with the following blocks on the plane and its orthogonal complement:
+Set $`p=2/25`$, so the threshold $`2\varepsilon^2`$ is $`32/625`$. A lower bound that needs no minimization comes from a Hermitian observable $`W`$ with the following blocks on the plane and its orthogonal complement.
 
 ```math
  \begin{aligned}
