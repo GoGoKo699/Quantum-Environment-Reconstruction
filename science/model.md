@@ -75,7 +75,7 @@ We use $`N`$ for this rotated channel when constructing a simulator. The origina
  L=\mathrm{id}+\Psi .
 ```
 
-Then $`N^*(A)=PL(A)P`$, $`L(I)=P^{-2}`$ and $`\|\Psi(I)\|=x/(1-x)`$. These are matrix calculations at design time. They require neither an inverse channel on unknown data nor postselection.
+Then $`N^*(A)=PL(A)P\,`$, $`L(I)=P^{-2}`$ and $`\|\Psi(I)\|=x/(1-x)`$. These are matrix calculations at design time. They require neither an inverse channel on unknown data nor postselection.
 
 ## The local coefficient
 

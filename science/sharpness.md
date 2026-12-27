@@ -20,7 +20,7 @@ T_1=t(E_{10}+E_{32}),\qquad
 T_2=t(E_{20}-E_{31}).
 ```
 
-Use $`L(H)=\sum_a T_a^\dagger H T_a`$, $`P=L(I)^{-1/2}`$ and Kraus operators $`K_a=T_aP`$. This defines a channel since $`PL(I)P=I`$. The two paths from level zero to level three have opposite signs,
+Use $`L(H)=\sum_a T_a^\dagger H T_a`$, $`P=L(I)^{-1/2}`$ and Kraus operators $`K_a=T_aP\,`$. This defines a channel since $`PL(I)P=I`$. The two paths from level zero to level three have opposite signs,
 
 ```math
 T_1T_2=t^2 E_{30},\qquad T_2T_1=-t^2 E_{30}.
@@ -54,7 +54,7 @@ Y_2&=h E_{20}-t E_{31}.
 
 These are well defined near zero. The squared column norm on level zero is $`1-2t^2+2t^4-q+2h^2=1`$. On each intermediate level it is $`b^2+t^2=1`$, and level three is unchanged. All off-diagonals of $`\sum_{i} Y_{i}^\dagger Y_i`$ vanish, proving trace preservation.
 
-To check all inputs at once, strip off the two outer factors of $`P`$ in the adjoint difference and write
+To check all inputs at once, strip off the two outer factors of *P* in the adjoint difference and write
 
 ```math
 F_{ij}=L(Y_i^\dagger Y_j)-T_i^\dagger T_j.
@@ -81,13 +81,13 @@ G_0=-E_{11}-E_{22}+E_{33},\qquad
 G_i=E_{i0}/\sqrt 2\quad(i=1,2).
 ```
 
-Their squared moduli sum to the identity. Let $`J`$ replace the input by the environment label zero with the same trace. The blocks above are precisely $`q(G^*-J^*)(e_{ij})`$. Restoring the factors of $`P`$ yields
+Their squared moduli sum to the identity. Let $`J`$ replace the input by the environment label zero with the same trace. The blocks above are precisely $`q(G^*-J^*)(e_{ij})`$. Restoring the factors of *P* yields
 
 ```math
 (DN-N^c)(\rho)=q(G-J)(P\rho P).
 ```
 
-The filter $`\rho\mapsto P\rho P`$ contracts the trace norm even with a reference. The difference of two channels has diamond norm at most two. Consequently
+The filter $`\rho\mapsto P\rho P\,`$ contracts the trace norm even with a reference. The difference of two channels has diamond norm at most two. Consequently
 
 ```math
 \frac{\eta(N)}{2c^2}\le\frac{q}{8t^4}
@@ -98,7 +98,7 @@ This matches the lower bound through the first correction. We have exhibited a s
 
 ## Raw noise operators fail in both directions
 
-Use a qubit and a small positive $`s`$. First set $`K_1=sE_{01}`$, $`K_2=sI`$ and choose $`K_0=P`$ positive by trace preservation. The two noise operators commute. Write
+Use a qubit and a small positive $`s`$. First set $`K_1=sE_{01}`$, $`K_2=sI`$ and choose $`K_0=P\,`$ positive by trace preservation. The two noise operators commute. Write
 
 ```math
 P^{-1}=\mathrm{diag}(a,b),\qquad
@@ -107,6 +107,6 @@ a=(1-s^2)^{-1/2},\quad b=(1-2s^2)^{-1/2}.
 
 The ratios instead satisfy $`[T_1,T_2]=s^2 b(b-a)E_{01}`$. Therefore $`c^2=2s^4 b^2(b-a)^2\sim s^8/2`$ and $`\eta(N)\sim s^8`$. A leading prediction from the two raw noise operators would miss this entire error.
 
-Conversely set $`T_1=sE_{01}`$, $`T_2=sI`$ and $`P=L(I)^{-1/2}`$. Here $`P`$ has unequal diagonal entries $`p_0=(1+s^2)^{-1/2}`$ and $`p_1=(1+2s^2)^{-1/2}`$. The raw commutator is $`s^2 p_1(p_1-p_0) E_{01}\ne0`$, while the commuting ratios give exact reconstruction. These examples use the [dominant Kraus criterion](https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/science/criterion.md).
+Conversely set $`T_1=sE_{01}`$, $`T_2=sI`$ and $`P=L(I)^{-1/2}`$. Here *P* has unequal diagonal entries $`p_0=(1+s^2)^{-1/2}`$ and $`p_1=(1+2s^2)^{-1/2}`$. The raw commutator is $`s^2 p_1(p_1-p_0) E_{01}\ne0`$, while the commuting ratios give exact reconstruction. These examples use the [dominant Kraus criterion](https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/science/criterion.md).
 
 [Reproduce the block and reference checks](../verification/check_relative.py)

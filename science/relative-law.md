@@ -17,7 +17,7 @@ c^2&=\left\|\sum_{i,a\gt 0}
 \end{aligned}
 ```
 
-All unmarked norms are operator norms. Count **both orders** of each pair. The ratios serve in designing and analyzing the simulator. The receiver never applies a physical inverse of $`P`$.
+All unmarked norms are operator norms. Count **both orders** of each pair. The ratios serve in designing and analyzing the simulator. The receiver never applies a physical inverse of *P*.
 
 **Theorem.** For any such representation, including a redundant one, define
 
@@ -48,7 +48,7 @@ In particular, whenever $`c\gt 0`$,
 
 The constants are independent of dimension, Kraus count and how quickly the commutators vanish. At $`c=0`$ the simulator below is exact. The [four-level example](sharpness.md) attains the lower correction through order $`\sqrt{x}`$.
 
-The [earlier exact criterion](https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/science/criterion.md) establishes the zero set and supplies the block factorization used here. [Lee and Hsieh, Theorem 2](https://arxiv.org/pdf/2612.28146v1) give the leading coefficient along each fixed mixture of identity and a channel. For mixing probability $`p`$ and fixed noise operators $`B_i`$, one has $`T_i=\sqrt{p/(1-p)}B_i`$, so this theorem recovers their optimal coefficient. Uniform relative control also covers changing noise directions and nonscalar $`P`$.
+The [earlier exact criterion](https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/science/criterion.md) establishes the zero set and supplies the block factorization used here. [Lee and Hsieh, Theorem 2](https://arxiv.org/pdf/2612.28146v1) give the leading coefficient along each fixed mixture of identity and a channel. For mixing probability $`p`$ and fixed noise operators $`B_i`$, one has $`T_i=\sqrt{p/(1-p)}B_i`$, so this theorem recovers their optimal coefficient. Uniform relative control also covers changing noise directions and nonscalar *P*.
 
 ## Columns and the reconstruction residual
 
@@ -121,7 +121,7 @@ Contract the commutator column against the adjoint ratio column on its second in
 
 The $`a=0`$ part of $`R`$ is $`E`$. The remaining column has norm at most $`\sqrt y\|E\|+c`$. Squaring and adding these two bounds gives $`\|R\|^2\le A(y)c^2`$.
 
-**Restore trace preservation.** Sum the diagonal Gram blocks and cancel the two outer factors of $`P`$ to obtain
+**Restore trace preservation.** Sum the diagonal Gram blocks and cancel the two outer factors of *P* to obtain
 
 ```math
 D_0^*(I)-I=L^{-1}\left(\sum_i R_i^\dagger R_i\right).

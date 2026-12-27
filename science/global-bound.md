@@ -91,7 +91,7 @@ Add a map that prepares label zero with effect $`(1+z)I-D_0^*(I)`$, then divide 
 
 ## Bounding the error with a two-dimensional test
 
-After composition with $`N`$, apply $`L`$ to each adjoint block and conjugate by $`P`$. The first row uses $`L(H_0)=I`$ and $`L(X_j)=T_j`$. For the remaining blocks,
+After composition with $`N`$, apply $`L`$ to each adjoint block and conjugate by *P*. The first row uses $`L(H_0)=I`$ and $`L(X_j)=T_j`$. For the remaining blocks,
 
 ```math
  LU=\mathrm{id}+2\Psi U .

@@ -98,7 +98,7 @@ Indeed, the traceless residual $`F-\lambda\odot S`$ has at most one positive eig
  \end{aligned}
 ```
 
-Hence the second residual diagonal is at least $`a-q+\ell`$. Positivity of $`S`$ bounds its plane coherence by $`\sqrt{a(1-a)}`$ in modulus. The residual off-diagonal modulus is therefore at least $`e`$. The largest eigenvalue of a Hermitian two-by-two matrix increases weakly in each diagonal and in the off-diagonal modulus. These bounds give the stated lower estimate.
+Hence the second residual diagonal is at least $`a-q+\ell`$. Positivity of $`S`$ bounds its plane coherence by $`\sqrt{a(1-a)}`$ in modulus. The residual off-diagonal modulus is at least *e*. The largest eigenvalue of a Hermitian two-by-two matrix increases weakly in each diagonal and in the off-diagonal modulus. These bounds give the stated lower estimate.
 
 Take $`S`$ supported on that plane with diagonal $`(a,1-a)`$ and real coherence $`\min\{\sqrt{a(1-a)},\sqrt{pq}/k\}`$. It meets all three bounds at once. There are no cross terms to the orthogonal subspace, where the residual is nonpositive. This proves attainability and specifies a simulator through $`D_S`$.
 

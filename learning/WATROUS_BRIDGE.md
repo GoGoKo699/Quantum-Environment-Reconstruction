@@ -52,7 +52,7 @@ Start with the [model](../science/model.md). The tester chooses a joint input, r
 
 ### M10–M20 · Compare histories coherently
 
-The dominant Kraus operator $`P`$ supplies a common input factor. Removing it on paper gives $`T_i=K_iP^{-1}`$. Two orders can now be compared in common coordinates. When the branch labels are $`i,a`$, their difference is $`T_iT_a-T_aT_i`$.
+The dominant Kraus operator *P* supplies a common input factor. Removing it on paper gives $`T_i=K_iP^{-1}`$. Two orders can now be compared in common coordinates. When the branch labels are $`i,a`$, their difference is $`T_{i}T_{a}-T_{a}T_{i}`$.
 
 In the [relative law](../science/relative-law.md), matching the dominant row first makes the remaining error a positive Gram matrix. This is why a residual in amplitude appears **squared** in the final bound. Conversely the reference test subtracts two amplitudes that agree for the target. The proof has to bound an entire column of errors at once to avoid a cost proportional to the number of labels. The [four-level example](../science/sharpness.md) shows how changing a coherence can lower the error even when the leading prediction is accurate.
 
